@@ -1,5 +1,9 @@
 # ImageTagger
 
+| :exclamation: This project is no longer maintained and the public RoboCup instance https://imagetagger.bit-bots.de is deactivated |
+|-----------------------------------------------------------------------------------------------------------------------------------|
+
+
 This is a collaborative online tool for labeling image data.
 
 If you are participating in RoboCup, you should not install your own instance but rather use the one provided by the Hamburg Bit-Bots (https://imagetagger.bit-bots.de). This enables you to use already labeled images from other teams and to share your own.
